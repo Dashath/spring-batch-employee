@@ -1,0 +1,13 @@
+id,firstName,lastName,email,salary
+1,John,Doe,john.doe@example.com,45000
+2,Jane,Smith,jane.smith@example.com,52000
+3,Bob,Johnson,bob.johnson@example.com,60000
+4,Alice,Williams,alice.williams@example.com,70000
+5,Charlie,Brown,charlie.brown@example.com,39000
+6,Dana,White,dana.white@example.com,48000
+7,Erin,Black,erin.black@example.com,51000
+8,Frank,Green,frank.green@example.com,56000
+9,Gina,Blue,gina.blue@example.com,59000
+10,Hector,Red,hector.red@example.com,62000
+11,Ian,Orange,ian.orange@example.com,43000
+12,Judy,Purple,judy.purple@example.com,47000
